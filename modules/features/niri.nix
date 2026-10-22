@@ -167,6 +167,7 @@
             Mod+Shift+Minus { set-window-height "-10%"; }
             Mod+Shift+Equal { set-window-height "+10%"; }
 
+            Mod+V hotkey-overlay-title="clipboard history" { spawn "${noctalia}" "msg" "panel-toggle" "clipboard" }
             Mod+Ctrl+V { toggle-window-floating; }
             Mod+Shift+V { switch-focus-between-floating-and-tiling; }
 
