@@ -12,14 +12,17 @@
       home = {
         stateVersion = "24.11";
         packages = with pkgs; [
+          aseprite
           curl
           discord
           freerdp
           godot_4
+          ldtk
           nil
           nixfmt
           openvpn
           slack
+          tiled
           wget
         ];
 

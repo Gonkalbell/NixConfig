@@ -5,7 +5,7 @@
 { self, inputs, ... }:
 {
   flake.nixosModules.framework16Configuration =
-    { inputs, pkgs, ... }:
+    { inputs, lib, pkgs, ... }:
     {
       imports = [
         self.nixosModules.framework16Hardware
