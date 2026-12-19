@@ -55,6 +55,8 @@
           settings.user.name = "John Michael Bell";
         };
 
+        kitty.enable = true;
+
         nix-index = {
           enable = true;
           enableBashIntegration = true;
