@@ -18,6 +18,7 @@
           freerdp
           godot_4
           ldtk
+          libreoffice
           nil
           nixfmt
           openvpn
