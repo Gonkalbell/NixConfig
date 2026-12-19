@@ -87,12 +87,6 @@ niri_overview_type_to_launch_enabled = true
 [theme]
 builtin = "Tokyo-Night"
 
-[wallpaper.default]
-path = "/nix/store/yjlbxpm2k7dcp8lnmr5r2vjlb4vbb7bp-noctalia-5.0.1/share/noctalia/assets/noctalia-wallpaper.png"
-
-[wallpaper.last]
-path = "/nix/store/yjlbxpm2k7dcp8lnmr5r2vjlb4vbb7bp-noctalia-5.0.1/share/noctalia/assets/noctalia-wallpaper.png"
-
 [widget.GPU]
 stat = "gpu_usage"
 type = "sysmon"
