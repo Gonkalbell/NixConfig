@@ -51,7 +51,7 @@
         git = {
           enable = true;
           lfs.enable = true;
-          settings.user.email = "johnmichaelbell@gmal.org";
+          settings.user.email = "johnmichaelbell@gmail.com";
           settings.user.name = "John Michael Bell";
         };
 
